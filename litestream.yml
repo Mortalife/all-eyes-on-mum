@@ -7,6 +7,7 @@ dbs:
         region: ${LITESTREAM_REPLICA_REGION}
         endpoint: ${LITESTREAM_REPLICA_ENDPOINT}
         force-path-style: true
+        auto-recover: true
 
   - path: /data/sidequest.sqlite
     replicas:
@@ -16,3 +17,4 @@ dbs:
         region: ${LITESTREAM_REPLICA_REGION}
         endpoint: ${LITESTREAM_REPLICA_ENDPOINT}
         force-path-style: true
+        auto-recover: true
