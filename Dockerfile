@@ -29,7 +29,7 @@ FROM node:26-slim AS production
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends ca-certificates wget && \
-    wget -qO /tmp/litestream.deb https://github.com/benbjohnson/litestream/releases/download/v0.5.6/litestream-0.5.6-linux-x86_64.deb && \
+    wget -qO /tmp/litestream.deb https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-x86_64.deb && \
     dpkg -i /tmp/litestream.deb && \
     rm /tmp/litestream.deb && \
     apt-get purge -y wget && \
